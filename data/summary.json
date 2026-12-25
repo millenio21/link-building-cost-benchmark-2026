@@ -1,0 +1,394 @@
+{
+  "dataset": "Millenio Link Building Cost Benchmark (December 2026)",
+  "pulled_utc": "2026-12-05T08:09:00Z",
+  "source_url": "https://millenio.ai/link-building-costs/",
+  "marketplace_url": "https://market.millenio.ai/",
+  "license": "CC-BY-4.0",
+  "scope": "Listed buyer prices (before VAT) across every active, visible listing on the Millenio Marketplace on 5 December 2026. Guest post listed prices include a Standard AI-drafted article; human-written tiers are optional add-ons. Aggregate statistics only; no individual publisher domains included.",
+  "disclosure": "Millenio Ltd (Worthing, UK) operates the Millenio Link Building Marketplace from which these listed buyer prices were sampled.",
+  "headline": {
+    "guest_post_listings": 16233,
+    "niche_edit_listings": 11159,
+    "total_listed_prices": 27392,
+    "median_guest_post_gbp": 112,
+    "median_guest_post_usd": 145,
+    "mean_guest_post_gbp": 177,
+    "mean_guest_post_usd": 229,
+    "guest_post_iqr_gbp": [
+      76,
+      185
+    ],
+    "guest_post_iqr_usd": [
+      99,
+      239
+    ],
+    "median_niche_edit_gbp": 89,
+    "median_niche_edit_usd": 115,
+    "high_grade_median_guest_post_gbp": 157,
+    "high_grade_median_guest_post_usd": 203,
+    "high_grade_median_niche_edit_gbp": 112,
+    "high_grade_median_niche_edit_usd": 145,
+    "same_site_both_count": 10982,
+    "same_site_niche_edit_cheaper_pct": 53,
+    "same_site_equal_pct": 28,
+    "same_site_niche_edit_dearer_pct": 19,
+    "sites_under_30_gbp": 26,
+    "sites_under_50_gbp": 824
+  },
+  "by_dr": [
+    {
+      "dr_band": "DR 0-19",
+      "median_guest_post_gbp": 93,
+      "median_guest_post_usd": 120,
+      "graded_high_pct": 7,
+      "iqr_low_gbp": 62,
+      "iqr_high_gbp": 131,
+      "median_niche_edit_gbp": 73,
+      "median_niche_edit_usd": 95,
+      "sites_priced_gp": 2594
+    },
+    {
+      "dr_band": "DR 20-29",
+      "median_guest_post_gbp": 100,
+      "median_guest_post_usd": 130,
+      "graded_high_pct": 20,
+      "iqr_low_gbp": 70,
+      "iqr_high_gbp": 153,
+      "median_niche_edit_gbp": 80,
+      "median_niche_edit_usd": 103,
+      "sites_priced_gp": 2347
+    },
+    {
+      "dr_band": "DR 30-39",
+      "median_guest_post_gbp": 104,
+      "median_guest_post_usd": 135,
+      "graded_high_pct": 26,
+      "iqr_low_gbp": 73,
+      "iqr_high_gbp": 168,
+      "median_niche_edit_gbp": 81,
+      "median_niche_edit_usd": 105,
+      "sites_priced_gp": 3665
+    },
+    {
+      "dr_band": "DR 40-49",
+      "median_guest_post_gbp": 116,
+      "median_guest_post_usd": 150,
+      "graded_high_pct": 31,
+      "iqr_low_gbp": 84,
+      "iqr_high_gbp": 197,
+      "median_niche_edit_gbp": 93,
+      "median_niche_edit_usd": 120,
+      "sites_priced_gp": 3001
+    },
+    {
+      "dr_band": "DR 50-59",
+      "median_guest_post_gbp": 131,
+      "median_guest_post_usd": 170,
+      "graded_high_pct": 32,
+      "iqr_low_gbp": 89,
+      "iqr_high_gbp": 199,
+      "median_niche_edit_gbp": 97,
+      "median_niche_edit_usd": 125,
+      "sites_priced_gp": 2472
+    },
+    {
+      "dr_band": "DR 60-69",
+      "median_guest_post_gbp": 151,
+      "median_guest_post_usd": 195,
+      "graded_high_pct": 39,
+      "iqr_low_gbp": 104,
+      "iqr_high_gbp": 243,
+      "median_niche_edit_gbp": 112,
+      "median_niche_edit_usd": 145,
+      "sites_priced_gp": 1207
+    },
+    {
+      "dr_band": "DR 70+",
+      "median_guest_post_gbp": 169,
+      "median_guest_post_usd": 219,
+      "graded_high_pct": 44,
+      "iqr_low_gbp": 112,
+      "iqr_high_gbp": 342,
+      "median_niche_edit_gbp": 127,
+      "median_niche_edit_usd": 165,
+      "sites_priced_gp": 945
+    }
+  ],
+  "by_traffic": [
+    {
+      "monthly_organic_visits": "0-100",
+      "median_guest_post_gbp": 91,
+      "median_guest_post_usd": 118,
+      "median_niche_edit_gbp": 76,
+      "median_niche_edit_usd": 99,
+      "iqr_low_gbp": 64,
+      "iqr_high_gbp": 131
+    },
+    {
+      "monthly_organic_visits": "101-1000",
+      "median_guest_post_gbp": 106,
+      "median_guest_post_usd": 137,
+      "median_niche_edit_gbp": 81,
+      "median_niche_edit_usd": 105,
+      "iqr_low_gbp": 75,
+      "iqr_high_gbp": 160
+    },
+    {
+      "monthly_organic_visits": "1001-10000",
+      "median_guest_post_gbp": 131,
+      "median_guest_post_usd": 169,
+      "median_niche_edit_gbp": 97,
+      "median_niche_edit_usd": 126,
+      "iqr_low_gbp": 89,
+      "iqr_high_gbp": 209
+    },
+    {
+      "monthly_organic_visits": "10001-50000",
+      "median_guest_post_gbp": 169,
+      "median_guest_post_usd": 219,
+      "median_niche_edit_gbp": 127,
+      "median_niche_edit_usd": 165,
+      "iqr_low_gbp": 108,
+      "iqr_high_gbp": 326
+    },
+    {
+      "monthly_organic_visits": "50001+",
+      "median_guest_post_gbp": 215,
+      "median_guest_post_usd": 279,
+      "median_niche_edit_gbp": 174,
+      "median_niche_edit_usd": 225,
+      "iqr_low_gbp": 131,
+      "iqr_high_gbp": 467
+    }
+  ],
+  "by_quality_grade": [
+    {
+      "quality_grade": "High",
+      "median_guest_post_gbp": 157,
+      "median_guest_post_usd": 203,
+      "median_organic_visits": 5003,
+      "median_dr": 45,
+      "iqr_low_gbp": 104,
+      "iqr_high_gbp": 275,
+      "median_niche_edit_gbp": 112,
+      "median_niche_edit_usd": 145
+    },
+    {
+      "quality_grade": "Mid",
+      "median_guest_post_gbp": 112,
+      "median_guest_post_usd": 145,
+      "median_organic_visits": 1000,
+      "median_dr": 39,
+      "iqr_low_gbp": 81,
+      "iqr_high_gbp": 181,
+      "median_niche_edit_gbp": 93,
+      "median_niche_edit_usd": 120
+    },
+    {
+      "quality_grade": "Low",
+      "median_guest_post_gbp": 91,
+      "median_guest_post_usd": 118,
+      "median_organic_visits": 18,
+      "median_dr": 32,
+      "iqr_low_gbp": 65,
+      "iqr_high_gbp": 134,
+      "median_niche_edit_gbp": 73,
+      "median_niche_edit_usd": 95
+    }
+  ],
+  "by_category": [
+    {
+      "category": "Lifestyle",
+      "sites_listed": 4233,
+      "sites_graded_high": 1020,
+      "median_guest_post_gbp": 112,
+      "median_guest_post_usd": 145,
+      "high_grade_median_gbp": 160,
+      "high_grade_median_usd": 207
+    },
+    {
+      "category": "Business",
+      "sites_listed": 3974,
+      "sites_graded_high": 846,
+      "median_guest_post_gbp": 112,
+      "median_guest_post_usd": 145,
+      "high_grade_median_gbp": 160,
+      "high_grade_median_usd": 207
+    },
+    {
+      "category": "News",
+      "sites_listed": 3955,
+      "sites_graded_high": 1263,
+      "median_guest_post_gbp": 112,
+      "median_guest_post_usd": 145,
+      "high_grade_median_gbp": 160,
+      "high_grade_median_usd": 207
+    },
+    {
+      "category": "Technology",
+      "sites_listed": 3287,
+      "sites_graded_high": 590,
+      "median_guest_post_gbp": 106,
+      "median_guest_post_usd": 137,
+      "high_grade_median_gbp": 165,
+      "high_grade_median_usd": 213
+    },
+    {
+      "category": "Travel",
+      "sites_listed": 2086,
+      "sites_graded_high": 746,
+      "median_guest_post_gbp": 127,
+      "median_guest_post_usd": 164,
+      "high_grade_median_gbp": 152,
+      "high_grade_median_usd": 196
+    },
+    {
+      "category": "Sports",
+      "sites_listed": 1722,
+      "sites_graded_high": 646,
+      "median_guest_post_gbp": 143,
+      "median_guest_post_usd": 186,
+      "high_grade_median_gbp": 185,
+      "high_grade_median_usd": 239
+    },
+    {
+      "category": "Finance",
+      "sites_listed": 1378,
+      "sites_graded_high": 257,
+      "median_guest_post_gbp": 118,
+      "median_guest_post_usd": 153,
+      "high_grade_median_gbp": 203,
+      "high_grade_median_usd": 263
+    },
+    {
+      "category": "Health",
+      "sites_listed": 1368,
+      "sites_graded_high": 280,
+      "median_guest_post_gbp": 109,
+      "median_guest_post_usd": 141,
+      "high_grade_median_gbp": 160,
+      "high_grade_median_usd": 207
+    },
+    {
+      "category": "Education",
+      "sites_listed": 1321,
+      "sites_graded_high": 338,
+      "median_guest_post_gbp": 112,
+      "median_guest_post_usd": 145,
+      "high_grade_median_gbp": 151,
+      "high_grade_median_usd": 195
+    },
+    {
+      "category": "Home",
+      "sites_listed": 1271,
+      "sites_graded_high": 258,
+      "median_guest_post_gbp": 108,
+      "median_guest_post_usd": 140,
+      "high_grade_median_gbp": 151,
+      "high_grade_median_usd": 195
+    },
+    {
+      "category": "Fashion",
+      "sites_listed": 817,
+      "sites_graded_high": 177,
+      "median_guest_post_gbp": 112,
+      "median_guest_post_usd": 145,
+      "high_grade_median_gbp": 151,
+      "high_grade_median_usd": 195
+    },
+    {
+      "category": "Automotive",
+      "sites_listed": 544,
+      "sites_graded_high": 177,
+      "median_guest_post_gbp": 144,
+      "median_guest_post_usd": 187,
+      "high_grade_median_gbp": 188,
+      "high_grade_median_usd": 243
+    },
+    {
+      "category": "Real estate",
+      "sites_listed": 393,
+      "sites_graded_high": 88,
+      "median_guest_post_gbp": 112,
+      "median_guest_post_usd": 145,
+      "high_grade_median_gbp": 135,
+      "high_grade_median_usd": 175
+    },
+    {
+      "category": "Law",
+      "sites_listed": 265,
+      "sites_graded_high": 63,
+      "median_guest_post_gbp": 135,
+      "median_guest_post_usd": 175,
+      "high_grade_median_gbp": 155,
+      "high_grade_median_usd": 201
+    },
+    {
+      "category": "Beauty",
+      "sites_listed": 237,
+      "sites_graded_high": 62,
+      "median_guest_post_gbp": 112,
+      "median_guest_post_usd": 145,
+      "high_grade_median_gbp": 135,
+      "high_grade_median_usd": 175
+    }
+  ],
+  "restricted_topic_premiums": [
+    {
+      "restricted_topic": "Gambling",
+      "sites_priced": 8625,
+      "median_guest_post_gbp": 158,
+      "median_guest_post_usd": 204,
+      "same_site_multiplier": 1.34,
+      "pct_charging_more": 80
+    },
+    {
+      "restricted_topic": "Dating",
+      "sites_priced": 3636,
+      "median_guest_post_gbp": 152,
+      "median_guest_post_usd": 196,
+      "same_site_multiplier": 1.35,
+      "pct_charging_more": 80
+    },
+    {
+      "restricted_topic": "Crypto",
+      "sites_priced": 7839,
+      "median_guest_post_gbp": 144,
+      "median_guest_post_usd": 186,
+      "same_site_multiplier": 1.31,
+      "pct_charging_more": 82
+    },
+    {
+      "restricted_topic": "CBD",
+      "sites_priced": 7002,
+      "median_guest_post_gbp": 143,
+      "median_guest_post_usd": 185,
+      "same_site_multiplier": 1.31,
+      "pct_charging_more": 81
+    },
+    {
+      "restricted_topic": "Forex",
+      "sites_priced": 6587,
+      "median_guest_post_gbp": 143,
+      "median_guest_post_usd": 185,
+      "same_site_multiplier": 1.3,
+      "pct_charging_more": 82
+    },
+    {
+      "restricted_topic": "Vape",
+      "sites_priced": 5265,
+      "median_guest_post_gbp": 135,
+      "median_guest_post_usd": 175,
+      "same_site_multiplier": 1.32,
+      "pct_charging_more": 85
+    },
+    {
+      "restricted_topic": "Loans",
+      "sites_priced": 6360,
+      "median_guest_post_gbp": 138,
+      "median_guest_post_usd": 179,
+      "same_site_multiplier": 1.27,
+      "pct_charging_more": 74
+    }
+  ]
+}

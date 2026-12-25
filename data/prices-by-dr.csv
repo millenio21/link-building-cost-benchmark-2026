@@ -1,0 +1,8 @@
+dr_band,median_guest_post_gbp,median_guest_post_usd,graded_high_pct,iqr_low_gbp,iqr_high_gbp,median_niche_edit_gbp,median_niche_edit_usd,sites_priced_gp
+DR 0-19,93,120,7,62,131,73,95,2594
+DR 20-29,100,130,20,70,153,80,103,2347
+DR 30-39,104,135,26,73,168,81,105,3665
+DR 40-49,116,150,31,84,197,93,120,3001
+DR 50-59,131,170,32,89,199,97,125,2472
+DR 60-69,151,195,39,104,243,112,145,1207
+DR 70+,169,219,44,112,342,127,165,945

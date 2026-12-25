@@ -1,0 +1,4 @@
+quality_grade,median_guest_post_gbp,median_guest_post_usd,median_organic_visits,median_dr,iqr_low_gbp,iqr_high_gbp,median_niche_edit_gbp,median_niche_edit_usd
+High,157,203,5003,45,104,275,112,145
+Mid,112,145,1000,39,81,181,93,120
+Low,91,118,18,32,65,134,73,95

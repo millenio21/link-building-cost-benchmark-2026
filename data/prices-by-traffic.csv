@@ -1,0 +1,6 @@
+monthly_organic_visits,median_guest_post_gbp,median_guest_post_usd,median_niche_edit_gbp,median_niche_edit_usd,iqr_low_gbp,iqr_high_gbp
+0-100,91,118,76,99,64,131
+101-1000,106,137,81,105,75,160
+1001-10000,131,169,97,126,89,209
+10001-50000,169,219,127,165,108,326
+50001+,215,279,174,225,131,467
